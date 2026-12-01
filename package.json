@@ -3,26 +3,41 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+<<<<<<< HEAD
   "type": "module",
   "scripts": {
     "dev": "cross-env NODE_ENV=development tsx watch src/index.ts",
     "build": "tsc",
     "start": "cross-env NODE_ENV=production node dist/index.js",
     "typecheck": "tsc --noEmit"
+=======
+  "scripts": {
+    "start": "cross-env NODE_ENV=production node src/index.js",
+    "dev": "cross-env NODE_ENV=development nodemon src/index.js"
+>>>>>>> b10ed1c649f931e62405ed0f1ffdabf99b5c6972
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
+<<<<<<< HEAD
+=======
+  "type": "module",
+>>>>>>> b10ed1c649f931e62405ed0f1ffdabf99b5c6972
   "dependencies": {
     "bcryptjs": "^3.0.3",
     "cors": "^2.8.6",
     "dotenv": "^18.0.10",
     "express": "^5.3.0",
     "google-auth-library": "^11.3.4",
+<<<<<<< HEAD
+=======
+    "joi": "^18.3.2",
+>>>>>>> b10ed1c649f931e62405ed0f1ffdabf99b5c6972
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.13.1",
     "multer": "^2.5.0",
     "nodemailer": "^10.6.1",
+<<<<<<< HEAD
     "redis": "^6.4.0",
     "zod": "^4.6.7"
   },
@@ -37,5 +52,12 @@
     "nodemon": "^3.1.14",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
+=======
+    "redis": "^6.4.0"
+  },
+  "devDependencies": {
+    "cross-env": "^10.1.0",
+    "nodemon": "^3.1.14"
+>>>>>>> b10ed1c649f931e62405ed0f1ffdabf99b5c6972
   }
 }
